@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{57860b2b-5fac-45e8-b39a-439dd52365e0}">
+		<property name="assetPath">
+			<value>1d4 7h3 Y0un9 - Dragon Head.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>276.19200000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{e267d686-f0e8-43ba-9ac8-8d234d82dddb}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="ParameterPreset" id="{b954fac5-7b2d-4ab0-b54b-c85db8d45a54}">
+		<property name="name">
+			<value>Melodie</value>
+		</property>
+		<relationship name="folder">
+			<destination>{67f65590-64fe-4e61-b65a-707f310fa59a}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{f76d2e89-494a-41a6-8ca3-ee49e96ba7c2}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{f76d2e89-494a-41a6-8ca3-ee49e96ba7c2}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
